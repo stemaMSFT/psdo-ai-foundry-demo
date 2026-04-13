@@ -8,6 +8,12 @@ variable "location" {
   type        = string
 }
 
+variable "prefix" {
+  description = "A prefix used to generate unique resource names."
+  type        = string
+  default     = "demo"
+}
+
 variable "key_vault_id" {
   description = "The Key Vault ID that should be used by the AI Foundry Hub."
   type        = string
